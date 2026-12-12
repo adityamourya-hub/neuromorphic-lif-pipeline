@@ -8,6 +8,27 @@ up for Vivado on the Digilent Arty A7-35T.
 
 ![Architecture](docs/figures/p1_architecture.png)
 
+## Demo: a fresh run, start to finish
+
+Both images below come from running this repository on a clean Ubuntu 24.04
+machine (Icarus Verilog 12.0, Verilator 5.020, Yosys 0.33) on 2026-12-12. They are
+**simulation results**; no Arty A7 board was connected for this capture.
+
+**Full regression: lint, Python model, unit and system testbenches, cross-checks, synthesis (15/15 pass, ~1m45s)**
+
+![Regression run](docs/demo/regression_run.png)
+
+**Waveform from the LIF neuron testbench (`tb_lif_neuron.vcd`)**: with weight 300 and
+threshold 1000, the membrane potential steps up each cycle, crosses threshold, emits a
+spike and resets, exactly as the Python reference model predicts.
+
+![LIF neuron waveform](docs/demo/lif_neuron_waveform.png)
+
+Reproduce both images with `bash scripts/demo/make_demo.sh`.
+
+<!-- Hardware slot: add a photo or short clip of the Arty A7-35T running this bitstream
+     (e.g. docs/demo/arty_board.jpg) and the ILA capture from vivado/insert_ila.tcl here. -->
+
 ## What actually ran
 
 | Item | Status | Evidence |
