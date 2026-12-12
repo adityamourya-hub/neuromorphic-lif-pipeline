@@ -1,0 +1,58 @@
+Warning: Resizing cell port neuro_top.u_core.lut_mem.0.0.DIADI from 64 bits to 16 bits.
+Warning: Resizing cell port neuro_top.u_core.lut_mem.0.0.DIPADIP from 8 bits to 2 bits.
+Warning: Resizing cell port neuro_top.u_core.lut_mem.0.0.DOADO from 64 bits to 16 bits.
+Warning: Resizing cell port neuro_top.u_core.lut_mem.0.0.DOBDO from 64 bits to 16 bits.
+Warning: Resizing cell port neuro_top.u_core.lut_mem.0.0.DOPADOP from 8 bits to 2 bits.
+Warning: Resizing cell port neuro_top.u_core.lut_mem.0.0.DOPBDOP from 8 bits to 2 bits.
+Warning: Resizing cell port neuro_top.u_core.lut_mem.0.0.WEA from 4 bits to 2 bits.
+Warning: Resizing cell port neuro_top.u_fifo.mem.0.0.ADDRARDADDR from 17 bits to 16 bits.
+Warning: Resizing cell port neuro_top.u_fifo.mem.0.0.ADDRBWRADDR from 17 bits to 16 bits.
+== neuro_top
+  Number of cells:               4146
+  BUFG                            2
+  CARRY4                        139
+  DSP48E1                         2
+  FDCE                         1341
+  FDPE                           22
+  LUT1                            3
+  LUT2                          336
+  LUT3                          130
+  LUT4                          236
+  LUT5                           91
+  LUT6                          236
+  MUXF7                          46
+  MUXF8                           4
+  RAM32M                          6
+  RAMB18E1                        2
+  RAMB36E1                        1
+rtl/clkgen_arty.v:33: Warning: Replacing floating point parameter u_mmcm.CLKIN1_PERIOD = 10.000000 with string.
+rtl/clkgen_arty.v:33: Warning: Replacing floating point parameter u_mmcm.CLKFBOUT_MULT_F = 10.000000 with string.
+rtl/clkgen_arty.v:33: Warning: Replacing floating point parameter u_mmcm.CLKOUT0_DIVIDE_F = 10.000000 with string.
+Warning: Resizing cell port arty_neuro_top.u_neuro.u_core.lut_mem.0.0.DIADI from 64 bits to 16 bits.
+Warning: Resizing cell port arty_neuro_top.u_neuro.u_core.lut_mem.0.0.DIPADIP from 8 bits to 2 bits.
+Warning: Resizing cell port arty_neuro_top.u_neuro.u_core.lut_mem.0.0.DOADO from 64 bits to 16 bits.
+Warning: Resizing cell port arty_neuro_top.u_neuro.u_core.lut_mem.0.0.DOBDO from 64 bits to 16 bits.
+Warning: Resizing cell port arty_neuro_top.u_neuro.u_core.lut_mem.0.0.DOPADOP from 8 bits to 2 bits.
+Warning: Resizing cell port arty_neuro_top.u_neuro.u_core.lut_mem.0.0.DOPBDOP from 8 bits to 2 bits.
+Warning: Resizing cell port arty_neuro_top.u_neuro.u_core.lut_mem.0.0.WEA from 4 bits to 2 bits.
+Warning: Resizing cell port arty_neuro_top.u_neuro.u_fifo.mem.0.0.ADDRARDADDR from 17 bits to 16 bits.
+Warning: Resizing cell port arty_neuro_top.u_neuro.u_fifo.mem.0.0.ADDRBWRADDR from 17 bits to 16 bits.
+== arty_neuro_top
+  Number of cells:               4437
+  BUFG                            2
+  CARRY4                        195
+  DSP48E1                         2
+  FDCE                         1417
+  FDPE                           24
+  LUT1                            5
+  LUT2                          450
+  LUT3                           82
+  LUT4                          275
+  LUT5                          115
+  LUT6                          201
+  MMCME2_BASE                     1
+  MUXF7                          59
+  MUXF8                           6
+  RAM32M                          6
+  RAMB18E1                        2
+  RAMB36E1                        1

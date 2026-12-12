@@ -1,0 +1,20 @@
+# --- generated build / simulation outputs (regenerate with scripts/) ---
+*.vvp
+*.vcd
+*.fst
+__pycache__/
+simulation/build/
+simulation/vbuild*/
+simulation/vbuild*.log
+simulation/waves/
+simulation/logs/
+simulation/vectors/
+sim/
+programs/build/
+vivado/out/
+vivado/.Xil/
+*.jou
+*.str
+openlane/runs/
+# --- third-party sources (fetched by scripts/fetch_deps.sh) ---
+third_party/

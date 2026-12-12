@@ -1,0 +1,5 @@
+LINT PASS  lif_neuron
+LINT PASS  async_fifo
+LINT PASS  neuro_top
+LINT PASS  dvs_event_gen
+LINT PASS  arty_neuro_top

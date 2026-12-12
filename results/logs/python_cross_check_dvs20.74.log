@@ -1,0 +1,2 @@
+python cross-check: events=3614 segments=3 spikes rtl=1416 python=1434 (discarded in flight by reset=18) state_mismatches=0 model_saturations=0
+TEST python_cross_check: PASS

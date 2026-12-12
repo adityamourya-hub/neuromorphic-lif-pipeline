@@ -1,0 +1,4 @@
+tb_async_fifo: wclk=10.00ns rclk=10.30ns depth=16 N=20000
+  writes=20016 reads=20016 overflow_attempts=15393 gray_checks=87382 errors=0
+TEST tb_async_fifo (wclk=10.00 rclk=10.30): PASS
+testbench/tb_async_fifo.v:203: $finish called at 443442300 (1ps)

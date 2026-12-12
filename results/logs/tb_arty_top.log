@@ -1,0 +1,4 @@
+  accepted=385 dropped=0 processed=385 spikes=23 oor=0
+  backpressure: accepted=736 dropped=36 overflow_led=1
+TEST tb_arty_top: PASS
+testbench/tb_arty_top.v:71: $finish called at 12006000000 (1ps)

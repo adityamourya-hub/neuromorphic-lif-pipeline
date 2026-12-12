@@ -1,0 +1,20 @@
+WARNING: testbench/tb_lif_neuron.v:77: $readmemh(simulation/vectors/lif_neuron_vectors.hex): Not enough words in the file for the requested range [0:65535].
+---------------------------------------------------------------
+ tb_lif_neuron segment report
+  [PASS] reset_defaults                   checks=5 errors=0
+  [PASS] threshold_crossing               checks=6 errors=0
+  [PASS] leak_decay_positive              checks=62 errors=0
+  [PASS] leak_decay_negative              checks=62 errors=0
+  [PASS] repeated_spikes_reset_to_value   checks=41 errors=0
+  [PASS] repeated_spikes_subtract         checks=42 errors=0
+  [PASS] event_accumulation               checks=81 errors=0
+  [PASS] enable_gating                    checks=9 errors=0
+  [PASS] sync_clear                       checks=4 errors=0
+  [PASS] async_reset_midrun               checks=4 errors=0
+  [PASS] saturation_positive              checks=14 errors=0
+  [PASS] saturation_negative              checks=7 errors=0
+  [PASS] accumulator_saturation           checks=83 errors=0
+  [PASS] random_stress                    checks=6004 errors=0
+  total checks=6424  spikes observed=228  errors=0
+TEST tb_lif_neuron: PASS
+testbench/tb_lif_neuron.v:137: $finish called at 64188000 (1ps)

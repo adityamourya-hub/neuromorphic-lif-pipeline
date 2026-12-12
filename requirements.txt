@@ -1,0 +1,3 @@
+# Python is used for the reference model, vector generation and trace checks
+# (standard library only) and for figures.
+matplotlib>=3.7

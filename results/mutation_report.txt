@@ -1,0 +1,29 @@
+Project 1 mutation (fault-injection) report
+============================================================
+baseline neuron : PASS
+baseline fifo   : PASS
+baseline system : PASS
+M1 leak rounds toward -inf instead of zero           tb=neuron  -> KILLED
+      first failure: FAIL t=766000 rec=82 seg=leak_decay_negative: got spk=0 v=-15313 sat=0 asat=0 exp spk=0 v=-15312 sat=0 asat=0
+M2 threshold compare '>=' becomes '>'                tb=neuron  -> KILLED
+      first failure: FAIL t=76000 rec=10 seg=threshold_crossing: got spk=0 v=1024 sat=0 asat=0 exp spk=1 v=0 sat=0 asat=0
+M3 saturation removed (wrap-around)                  tb=neuron  -> KILLED
+      first failure: FAIL t=3176000 rec=336 seg=saturation_positive: got spk=0 v=-5537 sat=1 asat=0 exp spk=1 v=0 sat=1 asat=0
+M4 FIFO full flag ignores pointer MSB inversion      tb=fifo    -> KILLED
+      first failure: FAIL t=220000: full asserted after exactly DEPTH writes
+M5 FIFO write allowed when full                      tb=fifo    -> KILLED
+      first failure: ASSERTION FAILED t=405000: write side lapped reader
+M6 RAW hazard interlock disabled                     tb=system  -> KILLED
+      first failure: FAIL t=16009865000 [max_rate_back_to_back] AER spike word mismatch
+M7 leak LUT dt saturation removed                    tb=system  -> KILLED
+      first failure: FAIL t=16062665000 [random_backpressure] AER spike word mismatch
+M8 output backpressure ignored by encoder            tb=system  -> KILLED
+      first failure: FAIL t=16054530000 [burst_backpressure_overflow] overflow_sticky not set after burst into full FIFO
+M9 out-of-range check removed                        tb=system  -> KILLED
+      first failure: FAIL t=16363005000 [out_of_range_events] core consumed an event the decoder model did not expect
+M10 dropped events not counted                       tb=system  -> KILLED
+      first failure: FAIL t=16061470000 [burst_backpressure_overflow] CSR value mismatch
+M11 subtract-reset uses v_reset                      tb=system  -> KILLED
+      first failure: FAIL t=16394465000 [subtract_reset_mode] AER spike word mismatch
+============================================================
+mutants killed: 11/11

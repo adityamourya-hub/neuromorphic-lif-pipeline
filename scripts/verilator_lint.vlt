@@ -1,0 +1,17 @@
+`verilator_config
+// lint waivers -- every entry is intentional and reviewed.
+// File-naming / empty-pin style rules (multiple small modules per file by design;
+// unused status outputs deliberately left unconnected).
+lint_off -rule DECLFILENAME
+lint_off -rule PINCONNECTEMPTY
+// Sized localparams initialised from 32-bit integer parameters (value fits by construction).
+lint_off -rule WIDTHTRUNC -file "*" -match "*Operator VAR '*' expects * bits on the Initial value*"
+// Intentionally discarded bits:
+//  d_mul[15:0]      : truncating >> FRAC in the leak-LUT builder
+//  rounded[upper]   : |v_leak| <= |V| so the upper product bits are pure sign extension
+//  prod_full[MSB]   : exact product needs one bit less than the generic signed multiply
+//  ts_shift[upper]  : leak tick is the timestamp modulo 2**TICK_W
+lint_off -rule UNUSEDSIGNAL -file "*" -match "*'d_mul'*"
+lint_off -rule UNUSEDSIGNAL -file "*" -match "*'rounded'*"
+lint_off -rule UNUSEDSIGNAL -file "*" -match "*'prod_full'*"
+lint_off -rule UNUSEDSIGNAL -file "*" -match "*'ts_shift'*"

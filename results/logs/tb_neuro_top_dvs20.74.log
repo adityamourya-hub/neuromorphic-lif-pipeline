@@ -1,0 +1,46 @@
+tb_neuro_top: clk_core=10.00ns clk_dvs=20.74ns seed=5
+[100000] scenario 1: reset_defaults_csr
+[3440000] scenario 2: reference_rate_10k_ev_per_s
+      driven=160 accepted=160 dropped=0 oor=0 processed=160 spikes=24
+      latency last=6 max=6 core cycles (ingress->spike)
+[16005740000] scenario 3: max_rate_back_to_back
+      driven=400 accepted=400 dropped=0 oor=0 processed=400 spikes=30
+      FIFO high-water mark = 4
+[16015090000] scenario 4: same_neuron_hazard_interlock
+      driven=128 accepted=128 dropped=0 oor=0 processed=128 spikes=25
+      hazard stall cycles = 348
+[16020930000] scenario 5: burst_backpressure_overflow
+      driven=1500 accepted=532 dropped=968 oor=0 processed=532 spikes=532
+      FIFO high-water mark = 512 (depth 512)
+[16061530000] scenario 6: random_backpressure
+      driven=900 accepted=900 dropped=0 oor=0 processed=900 spikes=550
+[16362450000] scenario 7: out_of_range_events
+      driven=300 accepted=300 dropped=0 oor=177 processed=123 spikes=5
+[16375840000] scenario 8: leak_reconfig_midstream
+      driven=600 accepted=600 dropped=0 oor=0 processed=600 spikes=93
+[16392680000] scenario 9: subtract_reset_mode
+      driven=400 accepted=400 dropped=0 oor=0 processed=400 spikes=116
+[16406150000] scenario 10: reset_midstream
+      driven=100 accepted=100 dropped=0 oor=0 processed=100 spikes=24
+[16431970000] scenario 11: clear_counters
+      driven=50 accepted=50 dropped=0 oor=0 processed=50 spikes=12
+[16436710000] scenario 12: interface_disable
+      driven=40 accepted=20 dropped=20 oor=0 processed=20 spikes=5
+---------------------------------------------------------------
+ tb_neuro_top scenario report (clk_dvs=20.74 ns)
+  [PASS] reset_defaults_csr
+  [PASS] reference_rate_10k_ev_per_s
+  [PASS] max_rate_back_to_back
+  [PASS] same_neuron_hazard_interlock
+  [PASS] burst_backpressure_overflow
+  [PASS] random_backpressure
+  [PASS] out_of_range_events
+  [PASS] leak_reconfig_midstream
+  [PASS] subtract_reset_mode
+  [PASS] reset_midstream
+  [PASS] clear_counters
+  [PASS] interface_disable
+  [PASS] final_state_ram_vs_model
+  total errors=0
+TEST tb_neuro_top (clk_dvs=20.74): PASS
+testbench/tb_neuro_top.v:543: $finish called at 16440360000 (1ps)

@@ -1,0 +1,20 @@
+Project 1 regression  2026-12-12T07:25:45Z
+iverilog: Icarus Verilog version 12.0 (stable) () | verilator: Verilator 5.020 2024-01-01 rev (Debian 5.020-1) | yosys: Yosys 0.33 (git sha1 2584903a060)
+---------------------------------------------------------------------
+lint (verilator -Wall, 5 tops)                 PASS 
+python model self-test                         PASS 
+python vector generation                       PASS (wrote 6489 records (6418 checked cycles, 14 segments) spikes=228 sat=39)
+tb_lif_neuron (vs python, 14 segments)         PASS 
+tb_async_fifo wclk=10ns rclk=23.7ns            PASS 
+tb_async_fifo wclk=31.3ns rclk=10ns            PASS 
+tb_async_fifo wclk=10ns rclk=10.3ns            PASS 
+tb_neuro_top clk_dvs=20.74ns (13 scenarios)    PASS 
+python cross-check of RTL trace (dvs=20.74ns)  PASS 
+tb_neuro_top clk_dvs=7.3ns (13 scenarios)      PASS 
+python cross-check of RTL trace (dvs=7.3ns)    PASS 
+tb_neuro_top clk_dvs=13.1ns (13 scenarios)     PASS 
+python cross-check of RTL trace (dvs=13.1ns)   PASS 
+tb_arty_top (board smoke test)                 PASS 
+yosys synth_xilinx (xc7) neuro_top + arty top  PASS 
+---------------------------------------------------------------------
+PROJECT 1 RESULT: 15 passed, 0 failed

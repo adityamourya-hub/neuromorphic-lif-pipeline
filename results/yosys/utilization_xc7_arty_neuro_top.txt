@@ -1,0 +1,34 @@
+
+13. Printing statistics.
+
+=== arty_neuro_top ===
+
+   Number of wires:               2718
+   Number of wire bits:           9891
+   Number of public wires:         405
+   Number of public wire bits:    4318
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:               4437
+     BUFG                            2
+     CARRY4                        195
+     DSP48E1                         2
+     FDCE                         1417
+     FDPE                           24
+     IBUF                           10
+     INV                          1578
+     LUT1                            5
+     LUT2                          450
+     LUT3                           82
+     LUT4                          275
+     LUT5                          115
+     LUT6                          201
+     MMCME2_BASE                     1
+     MUXF7                          59
+     MUXF8                           6
+     OBUF                            6
+     RAM32M                          6
+     RAMB18E1                        2
+     RAMB36E1                        1
+
