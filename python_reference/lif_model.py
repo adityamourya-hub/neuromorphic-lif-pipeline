@@ -164,7 +164,7 @@ class Decoder:
 
     def decode(self, x, y, pol, ts_us):
         """Return (nidx, weight, tick) or None for an out-of-range event."""
-        if x >= self.sensor_w or y >= self.sensor_h:
+        if not (0 <= x < self.sensor_w and 0 <= y < self.sensor_h):
             return None
         nidx = (y >> self.pool_shift) * self.grid_x + (x >> self.pool_shift)
         w = self.w_on if pol else self.w_off
