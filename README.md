@@ -1,5 +1,10 @@
 # Neuromorphic event-driven LIF pipeline — RTL & FPGA (Artix-7 / Arty A7-35T)
 
+<!-- portfolio-context -->
+**Research track — Compute.** Sparse, event-driven neural computation in synthesizable RTL. [Research index](https://github.com/adityamourya-hub).
+<!-- /portfolio-context -->
+
+
 A synthesizable, **event-driven** spiking-neural-network pipeline built out of
 Leaky Integrate-and-Fire neurons. It's meant for sparse, asynchronous-style
 event data from a Dynamic Vision Sensor (DVS), not dense frame-based work.
