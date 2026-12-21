@@ -1,7 +1,31 @@
 # FPGA workflow — Digilent Arty A7-35T (XC7A35TICSG324-1L)
 
-> **Status:** written for Vivado but **never run**. This environment had no
-> Vivado and no board. Steps marked ⚠ have to be checked on real hardware.
+This guide targets the [public board wrapper](../rtl/arty_neuro_top.v).
+The earlier [lab run](../README.md#lab-work-and-public-rtl) used simulated
+camera input. The Vivado steps below still need validation against this
+revision. No routed timing report or board capture is included.
+
+## What the simulation checks
+
+![The simulated generator feeds the FIFO and LIF core. Blocking the spike output produces 36 counted drops.](arty-smoke-test.svg)
+
+The [testbench](../testbench/tb_arty_top.v) substitutes a
+[behavioural clock model](../testbench/models/clkgen_arty_sim.v) for the
+FPGA clock manager. It uses a 20.74 ns event clock and a 10 ns core clock.
+The build targets 20 ns and 10 ns respectively.
+
+1. With `sw = 0110`, the synthetic source is enabled at its nominal 100 k events/s setting. The test checks event processing and spike activity for 4 ms.
+2. A pulse on `btn[0]` clears the counters. The test sets `sw[3]`, which drives `out_ready` low after synchronization.
+3. After 8 ms, the test checks that the drop count is nonzero and `led[1]` is high. The [saved log](../results/logs/tb_arty_top.log) contains both snapshots.
+
+## Recording a board run
+
+Record the commit SHA, Vivado version, board revision and switch settings.
+Keep the routed timing, utilization and CDC reports with the bitstream
+identifier. Capture the generator and spike output in the ILA, including
+the interval with backpressure. State whether the input came from the
+on-chip generator or an external interface. The standard wrapper uses the
+[on-chip generator](../rtl/dvs_event_gen.v).
 
 ## 1. Prerequisites
 
@@ -69,9 +93,9 @@ board revision. ⚠
 | `led0_g` | generator activity |
 | `led1_r` | MMCM not locked |
 
-Expected behaviour — as seen in the `tb_arty_top` simulation: at 100 k ev/s,
-spikes occur within milliseconds (led[0] flickers). With `sw[3]=1`, led[1]
-lights after the 512-entry FIFO fills.
+In simulation the spike indicator asserts during the first 4 ms. Holding
+`sw[3]` high blocks the output until the input FIFO fills and events begin
+to drop. Check the sticky overflow indicator on `led[1]`.
 
 ## 5. ILA debug
 

@@ -31,11 +31,10 @@ confirmed.
 | L2 | Yosys | ILA-only debug nets were optimized away in the board top | Yosys does not honour `mark_debug` | added `keep` (honoured by both Yosys and Vivado) on the probe nets |
 | F1 | figure review | architecture-diagram labels overlapped and a waveform showed X stubs | layout; `$dumpoff` writes X | re-routed; the waveform renderer clips at the first X sample |
 
-## Where it stands
+## Public RTL verification
 
 - Regression 15/15 PASS (`results/regression_summary.txt`).
 - Fault injection: 11/11 mutants killed (rounding, threshold compare,
   saturation, FIFO full and push gating, hazard interlock, LUT saturation,
   backpressure, bounds check, drop counter, reset mode).
-- **Still open:** Vivado implementation and timing, `report_cdc`, board
-  bring-up, ILA capture.
+- The [board wrapper simulation](../results/logs/tb_arty_top.log) uses a behavioural clock model. Vivado implementation, timing, `report_cdc` and an on-board capture remain open for the public revision. The [earlier lab run](../README.md#lab-work-and-public-rtl) is separate.

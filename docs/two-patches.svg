@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 518" width="1120" height="518" role="img" aria-labelledby="title desc">
+  <title id="title">One OFF event delays the second spike</title>
+  <desc id="desc">Pre-reset membrane potential for two patches in the ten-event CSV. Neuron 0 fires at 60 microseconds. Neuron 17 fires at 1124 microseconds.</desc>
+  <rect x="0" y="0" width="1120" height="518" rx="12" fill="#f6f8fc" stroke="none" stroke-width="1.5"/>
+  <rect x="0" y="0" width="1120" height="7" rx="0" fill="#00695e" stroke="none" stroke-width="1.5"/>
+  <text x="35" y="43" font-family="Consolas, Liberation Mono, monospace" font-size="18" font-weight="700" fill="#00695e" text-anchor="start">LIF  /  PYTHON REPLAY</text>
+  <text x="1085" y="43" font-family="Consolas, Liberation Mono, monospace" font-size="18" font-weight="700" fill="#4b627e" text-anchor="end">two_patches.csv</text>
+  <text x="34" y="88" font-family="Arial, Helvetica, sans-serif" font-size="35" font-weight="700" fill="#112540" text-anchor="start">One OFF event delays the second spike</text>
+  <rect x="34" y="118" width="516" height="320" rx="10" fill="#fff" stroke="#cbd7e5" stroke-width="1.5"/>
+  <text x="54" y="154" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="700" fill="#112540" text-anchor="start">Neuron 0</text>
+  <text x="529" y="154" font-family="Consolas, Liberation Mono, monospace" font-size="18" font-weight="700" fill="#4b627e" text-anchor="end">TICK 0</text>
+  <path d="M53 362h478" fill="none" stroke="#cbd7e5" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M53 291.856h478" fill="none" stroke="#cbd7e5" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="5 6"/>
+  <path d="M53 221.712h478" fill="none" stroke="#b73a17" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="5 6"/>
+  <rect x="83.85" y="326.928" width="71.3" height="35.072" rx="3" fill="#244eac" stroke="none" stroke-width="1.5"/>
+  <rect x="91.5" y="296.928" width="56" height="23" rx="3" fill="#fff" stroke="none" stroke-width="1.5"/>
+  <text x="119.5" y="315.928" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#244eac" text-anchor="middle">256</text>
+  <text x="119.5" y="390" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" fill="#4b627e" text-anchor="middle">0 µs</text>
+  <text x="119.5" y="418" font-family="Consolas, Liberation Mono, monospace" font-size="17" font-weight="700" fill="#244eac" text-anchor="middle">ON</text>
+  <rect x="198.85" y="291.856" width="71.3" height="70.144" rx="3" fill="#244eac" stroke="none" stroke-width="1.5"/>
+  <rect x="206.5" y="261.856" width="56" height="23" rx="3" fill="#fff" stroke="none" stroke-width="1.5"/>
+  <text x="234.5" y="280.856" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#244eac" text-anchor="middle">512</text>
+  <text x="234.5" y="390" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" fill="#4b627e" text-anchor="middle">20 µs</text>
+  <text x="234.5" y="418" font-family="Consolas, Liberation Mono, monospace" font-size="17" font-weight="700" fill="#244eac" text-anchor="middle">ON</text>
+  <rect x="313.85" y="256.784" width="71.3" height="105.21600000000001" rx="3" fill="#244eac" stroke="none" stroke-width="1.5"/>
+  <rect x="321.5" y="226.784" width="56" height="23" rx="3" fill="#fff" stroke="none" stroke-width="1.5"/>
+  <text x="349.5" y="245.784" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#244eac" text-anchor="middle">768</text>
+  <text x="349.5" y="390" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" fill="#4b627e" text-anchor="middle">40 µs</text>
+  <text x="349.5" y="418" font-family="Consolas, Liberation Mono, monospace" font-size="17" font-weight="700" fill="#244eac" text-anchor="middle">ON</text>
+  <rect x="428.85" y="221.712" width="71.3" height="140.288" rx="3" fill="#00695e" stroke="none" stroke-width="1.5"/>
+  <rect x="436.5" y="191.712" width="56" height="23" rx="3" fill="#fff" stroke="none" stroke-width="1.5"/>
+  <text x="464.5" y="210.712" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#00695e" text-anchor="middle">1024</text>
+  <text x="464.5" y="390" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" fill="#4b627e" text-anchor="middle">60 µs</text>
+  <text x="464.5" y="418" font-family="Consolas, Liberation Mono, monospace" font-size="17" font-weight="700" fill="#00695e" text-anchor="middle">FIRE</text>
+  <rect x="570" y="118" width="516" height="320" rx="10" fill="#fff" stroke="#cbd7e5" stroke-width="1.5"/>
+  <text x="590" y="154" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="700" fill="#112540" text-anchor="start">Neuron 17</text>
+  <text x="1065" y="154" font-family="Consolas, Liberation Mono, monospace" font-size="18" font-weight="700" fill="#4b627e" text-anchor="end">TICK 1</text>
+  <path d="M589 362h478" fill="none" stroke="#cbd7e5" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M589 291.856h478" fill="none" stroke="#cbd7e5" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="5 6"/>
+  <path d="M589 221.712h478" fill="none" stroke="#b73a17" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="5 6"/>
+  <rect x="612.5666666666667" y="326.928" width="47.53333333333334" height="35.072" rx="3" fill="#244eac" stroke="none" stroke-width="1.5"/>
+  <rect x="608.3333333333334" y="296.928" width="56" height="23" rx="3" fill="#fff" stroke="none" stroke-width="1.5"/>
+  <text x="636.3333333333334" y="315.928" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#244eac" text-anchor="middle">256</text>
+  <text x="636.3333333333334" y="390" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" fill="#4b627e" text-anchor="middle">1024 µs</text>
+  <text x="636.3333333333334" y="418" font-family="Consolas, Liberation Mono, monospace" font-size="17" font-weight="700" fill="#244eac" text-anchor="middle">ON</text>
+  <rect x="689.2333333333333" y="344.464" width="47.53333333333334" height="17.536" rx="3" fill="#b73a17" stroke="none" stroke-width="1.5"/>
+  <rect x="685" y="314.464" width="56" height="23" rx="3" fill="#fff" stroke="none" stroke-width="1.5"/>
+  <text x="713" y="333.464" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#b73a17" text-anchor="middle">128</text>
+  <text x="713" y="390" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" fill="#4b627e" text-anchor="middle">1044 µs</text>
+  <text x="713" y="418" font-family="Consolas, Liberation Mono, monospace" font-size="17" font-weight="700" fill="#b73a17" text-anchor="middle">OFF</text>
+  <rect x="765.9000000000001" y="309.392" width="47.53333333333334" height="52.608000000000004" rx="3" fill="#244eac" stroke="none" stroke-width="1.5"/>
+  <rect x="761.6666666666667" y="279.392" width="56" height="23" rx="3" fill="#fff" stroke="none" stroke-width="1.5"/>
+  <text x="789.6666666666667" y="298.392" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#244eac" text-anchor="middle">384</text>
+  <text x="789.6666666666667" y="390" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" fill="#4b627e" text-anchor="middle">1064 µs</text>
+  <text x="789.6666666666667" y="418" font-family="Consolas, Liberation Mono, monospace" font-size="17" font-weight="700" fill="#244eac" text-anchor="middle">ON</text>
+  <rect x="842.5666666666667" y="274.32" width="47.53333333333334" height="87.68" rx="3" fill="#244eac" stroke="none" stroke-width="1.5"/>
+  <rect x="838.3333333333334" y="244.32" width="56" height="23" rx="3" fill="#fff" stroke="none" stroke-width="1.5"/>
+  <text x="866.3333333333334" y="263.32" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#244eac" text-anchor="middle">640</text>
+  <text x="866.3333333333334" y="390" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" fill="#4b627e" text-anchor="middle">1084 µs</text>
+  <text x="866.3333333333334" y="418" font-family="Consolas, Liberation Mono, monospace" font-size="17" font-weight="700" fill="#244eac" text-anchor="middle">ON</text>
+  <rect x="919.2333333333333" y="239.248" width="47.53333333333334" height="122.75200000000001" rx="3" fill="#244eac" stroke="none" stroke-width="1.5"/>
+  <rect x="915" y="209.248" width="56" height="23" rx="3" fill="#fff" stroke="none" stroke-width="1.5"/>
+  <text x="943" y="228.248" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#244eac" text-anchor="middle">896</text>
+  <text x="943" y="390" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" fill="#4b627e" text-anchor="middle">1104 µs</text>
+  <text x="943" y="418" font-family="Consolas, Liberation Mono, monospace" font-size="17" font-weight="700" fill="#244eac" text-anchor="middle">ON</text>
+  <rect x="995.9000000000001" y="204.176" width="47.53333333333334" height="157.824" rx="3" fill="#00695e" stroke="none" stroke-width="1.5"/>
+  <rect x="991.6666666666667" y="174.176" width="56" height="23" rx="3" fill="#fff" stroke="none" stroke-width="1.5"/>
+  <text x="1019.6666666666667" y="193.176" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#00695e" text-anchor="middle">1152</text>
+  <text x="1019.6666666666667" y="390" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" fill="#4b627e" text-anchor="middle">1124 µs</text>
+  <text x="1019.6666666666667" y="418" font-family="Consolas, Liberation Mono, monospace" font-size="17" font-weight="700" fill="#00695e" text-anchor="middle">FIRE</text>
+  <path d="M36 481h41" fill="none" stroke="#b73a17" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="5 5"/>
+  <text x="90" y="488" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="700" fill="#b73a17" text-anchor="start">Threshold 1024</text>
+  <text x="310" y="488" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="400" fill="#112540" text-anchor="start">Bars show potential before reset. A spike resets the neuron to zero.</text>
+</svg>

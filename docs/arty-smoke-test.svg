@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 508" width="1120" height="508" role="img" aria-labelledby="title desc">
+  <title id="title">How the testbench forces an overflow</title>
+  <desc id="desc">A synthetic source feeds a dual-clock FIFO and LIF pipeline. The switch forces output ready low. Counters are cleared between the two observations.</desc>
+  <rect x="0" y="0" width="1120" height="508" rx="12" fill="#f6f8fc" stroke="none" stroke-width="1.5"/>
+  <rect x="0" y="0" width="1120" height="7" rx="0" fill="#00695e" stroke="none" stroke-width="1.5"/>
+  <text x="35" y="43" font-family="Consolas, Liberation Mono, monospace" font-size="18" font-weight="700" fill="#00695e" text-anchor="start">ARTY A7-35T  /  RTL SIMULATION</text>
+  <text x="1085" y="43" font-family="Consolas, Liberation Mono, monospace" font-size="18" font-weight="700" fill="#4b627e" text-anchor="end">tb_arty_top.v</text>
+  <text x="34" y="88" font-family="Arial, Helvetica, sans-serif" font-size="35" font-weight="700" fill="#112540" text-anchor="start">How the testbench forces an overflow</text>
+  <rect x="34" y="132" width="222" height="96" rx="9" fill="#e1ebfc" stroke="none" stroke-width="1.5"/>
+  <text x="145" y="171" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="700" fill="#112540" text-anchor="middle">Moving edge</text>
+  <text x="145" y="204" font-family="Consolas, Liberation Mono, monospace" font-size="19" font-weight="700" fill="#244eac" text-anchor="middle">dvs_event_gen</text>
+  <rect x="298" y="132" width="230" height="96" rx="9" fill="#d8f2eb" stroke="none" stroke-width="1.5"/>
+  <text x="413" y="171" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="700" fill="#00695e" text-anchor="middle">Async FIFO</text>
+  <text x="413" y="204" font-family="Consolas, Liberation Mono, monospace" font-size="19" font-weight="700" fill="#00695e" text-anchor="middle">512 entries</text>
+  <path d="M264 180 L289 180 m-10 -5.6000000000000005 L289 180 l-10 5.6000000000000005" fill="none" stroke="#112540" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="570" y="132" width="234" height="96" rx="9" fill="#e1ebfc" stroke="none" stroke-width="1.5"/>
+  <text x="687" y="171" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="700" fill="#112540" text-anchor="middle">LIF pipeline</text>
+  <text x="687" y="204" font-family="Consolas, Liberation Mono, monospace" font-size="19" font-weight="700" fill="#244eac" text-anchor="middle">256 neurons</text>
+  <path d="M536 180 L561 180 m-10 -5.6000000000000005 L561 180 l-10 5.6000000000000005" fill="none" stroke="#112540" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="846" y="132" width="240" height="96" rx="9" fill="#e1ebfc" stroke="none" stroke-width="1.5"/>
+  <text x="966" y="171" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="700" fill="#112540" text-anchor="middle">Spike output</text>
+  <text x="966" y="204" font-family="Consolas, Liberation Mono, monospace" font-size="19" font-weight="700" fill="#244eac" text-anchor="middle">valid / ready</text>
+  <path d="M812 180 L837 180 m-10 -5.6000000000000005 L837 180 l-10 5.6000000000000005" fill="none" stroke="#112540" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="145" y="261" font-family="Consolas, Liberation Mono, monospace" font-size="18" font-weight="700" fill="#4b627e" text-anchor="middle">~48.2 MHz</text>
+  <text x="413" y="261" font-family="Consolas, Liberation Mono, monospace" font-size="18" font-weight="700" fill="#4b627e" text-anchor="middle">clock crossing</text>
+  <text x="687" y="261" font-family="Consolas, Liberation Mono, monospace" font-size="18" font-weight="700" fill="#4b627e" text-anchor="middle">100 MHz</text>
+  <text x="966" y="261" font-family="Consolas, Liberation Mono, monospace" font-size="18" font-weight="700" fill="#b73a17" text-anchor="middle">sw[3] blocks output</text>
+  <path d="M34 286H1086" fill="none" stroke="#cbd7e5" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="34" y="308" width="516" height="167" rx="10" fill="#fff" stroke="#cbd7e5" stroke-width="1.5"/>
+  <text x="55" y="348" font-family="Consolas, Liberation Mono, monospace" font-size="20" font-weight="700" fill="#00695e" text-anchor="start">4 ms  /  output ready</text>
+  <text x="55" y="397" font-family="Arial, Helvetica, sans-serif" font-size="26" font-weight="700" fill="#112540" text-anchor="start">385 processed · 23 spikes</text>
+  <text x="55" y="440" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="400" fill="#4b627e" text-anchor="start">385 accepted, 0 dropped</text>
+  <rect x="570" y="308" width="516" height="167" rx="10" fill="#fff" stroke="#cbd7e5" stroke-width="1.5"/>
+  <text x="591" y="348" font-family="Consolas, Liberation Mono, monospace" font-size="20" font-weight="700" fill="#b73a17" text-anchor="start">8 ms  /  output blocked</text>
+  <text x="591" y="397" font-family="Arial, Helvetica, sans-serif" font-size="26" font-weight="700" fill="#112540" text-anchor="start">36 dropped · overflow LED high</text>
+  <text x="591" y="440" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="400" fill="#4b627e" text-anchor="start">736 accepted after counter clear</text>
+</svg>
